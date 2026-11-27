@@ -1,0 +1,6 @@
+{
+  "name": "E-WATT — India Energy Intelligence & Consumer Rights Platform",
+  "description": "POWER WITH ENERGY: India's unified platform for electricity bill intelligence, solar & EV calculators, smart meter tools, DISCOM directory, government schemes, and consumer rights assistance.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

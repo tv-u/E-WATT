@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F172A"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="6"/>
+  <path d="M286 96L154 278H252L224 416L358 230H258L286 96Z" fill="url(#ewattGrad)"/>
+  <defs>
+    <linearGradient id="ewattGrad" x1="154" y1="96" x2="358" y2="416" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+</svg>
