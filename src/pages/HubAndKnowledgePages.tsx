@@ -45,6 +45,13 @@ export const DomainHubPage: React.FC<{
           shortDesc: 'Measure Imp/kWh pulse load and maintain meter reading history.',
           shortDescHi: 'Imp/kWh से लोड अनुमान और रीडिंग इतिहास रखें।',
         },
+        {
+          slug: '../pro-lab',
+          name: 'Pro Lab: MCB Circuit Simulator & Sensors',
+          nameHi: 'प्रो-लैब: MCB सर्किट सिम्युलेटर व सेंसर',
+          shortDesc: 'Simulate room circuits, 30mA RCCB trips, voltage stress & camera/mic tools.',
+          shortDescHi: 'रूम सर्किट, MCB ट्रिप, वोल्टेज स्ट्रेस और सेंसर टूल्स।',
+        },
       ],
     },
     solar: {
@@ -58,29 +65,33 @@ export const DomainHubPage: React.FC<{
         ...CALCULATOR_CATALOG.filter((c) => c.slug === 'solar-system' || c.slug === 'solar-roi'),
         {
           slug: '../solar-roof',
-          name: '2D Solar Roof Layout Planner',
-          nameHi: '2D सोलर रूफ लेआउट प्लानर',
-          shortDesc: 'Map roof dimensions, water tank/mumty obstacles & export layout PDF.',
-          shortDescHi: 'छत के आकार व बाधाओं के अनुसार पैनल व्यवस्था और PDF निर्यात।',
+          name: '2D Solar Roof & Shadow Simulator',
+          nameHi: '2D सोलर रूफ और छाया सिम्युलेटर',
+          shortDesc: 'Map roof dimensions, obstacle shadows (6AM–6PM) & MPPT string check.',
+          shortDescHi: 'छत लेआउट, छाया सिमुलेशन और MPPT स्ट्रिंग जांच।',
         },
         {
           slug: '../simulator',
           name: 'Unified Solar + Battery + EV Simulator',
           nameHi: 'सोलर + बैटरी + ईवी सिम्युलेटर',
-          shortDesc: 'Compare Grid Only vs Solar+Battery+EV over 1 to 25 years.',
-          shortDescHi: '1 से 25 वर्षों के लिए ग्रिड बनाम सोलर+बैटरी+ईवी तुलना।',
+          shortDesc: 'Compare Grid Only vs Solar+Battery+EV with live power flow diagram.',
+          shortDescHi: 'लाइव पावर फ्लो और 25-वर्षीय तुलना।',
         },
       ],
     },
     battery: {
       kicker: 'Module 06 · Battery & Inverter Intelligence',
-      title: lang === 'hi' ? 'बैटरी बैकअप, इन्वर्टर VA व पावर टूल्स' : 'Battery, Inverter & Power Conversion Hub',
+      title: lang === 'hi' ? 'बैटरी बैकअप, इन्वर्टर VA व वायरिंग सुरक्षा' : 'Battery, Inverter & Wiring Safety Hub',
       desc:
         lang === 'hi'
-          ? 'इन्वर्टर VA क्षमता, बैटरी Ah बैकअप समय, LiFePO4 बनाम लेड-एसिड लागत और VA-Watt रूपांतरण।'
-          : 'Inverter VA sizing, battery backup runtime, Lithium LiFePO4 vs Lead-Acid lifecycle cost, and VA-to-Watt conversion.',
+          ? 'इन्वर्टर VA क्षमता, बैटरी Ah बैकअप समय, LiFePO4 बनाम लेड-एसिड लागत, MCB/तार गेज और VA-Watt रूपांतरण।'
+          : 'Inverter VA sizing, battery backup runtime, LiFePO4 vs Lead-Acid lifecycle cost, MCB/wire gauge sizing, and VA-to-Watt conversion.',
       tools: CALCULATOR_CATALOG.filter(
-        (c) => c.slug === 'battery-inverter' || c.slug === 'va-watt' || c.slug === 'power-conversions'
+        (c) =>
+          c.slug === 'battery-inverter' ||
+          c.slug === 'va-watt' ||
+          c.slug === 'safety-wiring' ||
+          c.slug === 'power-conversions'
       ),
     },
     ev: {

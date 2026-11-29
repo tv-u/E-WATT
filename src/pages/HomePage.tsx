@@ -162,8 +162,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                     { path: '/calculators/electricity-bill', label: lang === 'hi' ? 'बिजली बिल' : 'Electricity Bill' },
                     { path: '/calculators/solar-system', label: lang === 'hi' ? 'PM सूर्य घर सब्सिडी' : 'PM Surya Ghar' },
                     { path: '/bill-scanner', label: lang === 'hi' ? 'बिल स्कैनर' : 'Scan Bill' },
-                    { path: '/consumer-rights', label: lang === 'hi' ? 'RTI / CGRF ड्राफ्ट' : 'RTI / CGRF Draft' },
-                    { path: '/simulator', label: lang === 'hi' ? '25-वर्षीय सिम्युलेटर' : '25-Yr Simulator' },
+                    { path: '/pro-lab', label: lang === 'hi' ? 'MCB व सेंसर लैब' : 'Pro Lab (MCB/Sensors)' },
+                    { path: '/engage', label: lang === 'hi' ? 'शब्दावली व क्विज' : 'Glossary & Quiz' },
                   ].map((q) => (
                     <button
                       key={q.path}
@@ -232,14 +232,14 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-4 pt-8 border-t border-slate-200 dark:border-slate-800">
             {[
               {
-                value: '14',
-                label: lang === 'hi' ? 'सत्यापित ऊर्जा कैलकुलेटर' : 'Tested Energy Calculators',
-                sub: lang === 'hi' ? 'बिजली, सोलर, बैटरी, ईवी, कृषि' : 'Electricity, Solar, Battery, EV, Agri',
+                value: '16',
+                label: lang === 'hi' ? 'सत्यापित ऊर्जा कैलकुलेटर सूट' : 'Energy Calculator Suites',
+                sub: lang === 'hi' ? 'बिजली, सोलर, बैटरी, ईवी, कृषि, सेफ्टी' : 'Electricity, Solar, Battery, EV, Safety',
               },
               {
-                value: '12+',
-                label: lang === 'hi' ? 'राज्य DISCOM टैरिफ प्रोफाइल' : 'State DISCOM Profiles',
-                sub: lang === 'hi' ? 'SERC स्लैब एवं CGRF लिंक सहित' : 'With SERC slabs & CGRF links',
+                value: '62 / 36',
+                label: lang === 'hi' ? 'DISCOMs (सभी 28 राज्य + 8 UT)' : 'DISCOMs (28 States + 8 UTs)',
+                sub: lang === 'hi' ? '100% भारत कवरेज व SERC लिंक' : '100% India Coverage & SERC Links',
               },
               {
                 value: '₹78,000',

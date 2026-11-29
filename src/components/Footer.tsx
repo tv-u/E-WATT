@@ -28,6 +28,7 @@ export const Footer: React.FC<FooterProps> = ({
         { path: '/calculators', label: t.navCalculators },
         { path: '/bill-scanner', label: t.ctaScanBill },
         { path: '/meter-lab', label: lang === 'hi' ? 'स्मार्ट मीटर लैब' : 'Smart Meter Lab' },
+        { path: '/pro-lab', label: lang === 'hi' ? 'प्रो-लैब (MCB/सेंसर)' : 'Pro Lab (MCB & Sensors)' },
         { path: '/simulator', label: lang === 'hi' ? 'एनर्जी सिम्युलेटर' : 'Energy Simulator' },
       ],
     },
@@ -45,7 +46,7 @@ export const Footer: React.FC<FooterProps> = ({
       links: [
         { path: '/consumer-rights', label: lang === 'hi' ? 'उपभोक्ता अधिकार व RTI' : 'Consumer Rights & RTI' },
         { path: '/schemes', label: lang === 'hi' ? 'सरकारी योजनाएं' : 'Government Schemes' },
-        { path: '/directory', label: lang === 'hi' ? 'DISCOM डायरेक्टरी' : 'India DISCOM Directory' },
+        { path: '/directory', label: lang === 'hi' ? 'DISCOM डायरेक्टरी (62)' : 'All-India DISCOMs (62)' },
         { path: '/knowledge', label: lang === 'hi' ? 'ज्ञान केंद्र' : 'Knowledge Center' },
       ],
     },
@@ -54,6 +55,7 @@ export const Footer: React.FC<FooterProps> = ({
       links: [
         { path: '/vault', label: lang === 'hi' ? 'पर्सनल एनर्जी वॉल्ट' : 'Personal Energy Vault' },
         { path: '/reports', label: lang === 'hi' ? 'रिपोर्ट और PDF स्टूडियो' : 'Reports & PDF Studio' },
+        { path: '/engage', label: lang === 'hi' ? 'चैलेंज, शब्दावली व API' : 'Challenge, Glossary & API' },
         { path: '/about', label: lang === 'hi' ? 'E-WATT के बारे में' : 'About E-WATT' },
         { path: '/contact', label: lang === 'hi' ? 'संपर्क व डेटा सुधार' : 'Contact & Corrections' },
         { path: '/admin', label: lang === 'hi' ? 'वेरिफाइड डेटा एडमिन' : 'Enterprise Admin OS' },

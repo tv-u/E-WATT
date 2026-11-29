@@ -207,6 +207,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               { path: '/ai-assistant', label: lang === 'hi' ? 'AI ऊर्जा सहायक' : 'AI Energy Assistant' },
               { path: '/vault', label: lang === 'hi' ? 'पर्सनल एनर्जी वॉल्ट' : 'Personal Energy Vault' },
               { path: '/reports', label: lang === 'hi' ? 'रिपोर्ट स्टूडियो' : 'Reports & PDF Studio' },
+              { path: '/pro-lab', label: lang === 'hi' ? 'प्रो-लैब व सेंसर टूल्स' : 'Pro Lab: MCB & Sensors' },
+              { path: '/engage', label: lang === 'hi' ? 'चैलेंज, शब्दावली व API' : 'Challenge, Glossary & API' },
               { path: '/knowledge', label: lang === 'hi' ? 'ज्ञान केंद्र' : 'Knowledge Center' },
             ].map((item) => (
               <button

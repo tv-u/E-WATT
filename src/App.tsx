@@ -11,6 +11,8 @@ import { DirectoryPage, SchemesPage } from './pages/DirectorySchemesPages';
 import { VaultPage, ReportsPage } from './pages/VaultAndReportsPages';
 import { AIAssistantPage, SimulatorPage } from './pages/SimulatorAndAIPages';
 import { DomainHubPage, KnowledgePage, AboutContactPage, AdminPage } from './pages/HubAndKnowledgePages';
+import { VisualAndSensorLabPage } from './pages/VisualAndSensorLabPage';
+import { EngageAndToolsPage } from './pages/EngageAndToolsPage';
 import { Language } from './services/i18n';
 import { CALCULATOR_CATALOG } from './data/calculators';
 
@@ -32,8 +34,8 @@ function getRouteMeta(pathname: string): { title: string; description: string } 
         'Calculate Indian electricity bills, scan meters, plan rooftop solar & EV charging, explore verified DISCOM tariffs, and draft consumer rights complaints.',
     },
     '/calculators': {
-      title: 'Energy Calculator Library (14 Tools) | E-WATT',
-      description: 'Unified Indian energy calculator engine for electricity bills, solar subsidy, battery backup, EVs, and power conversions.',
+      title: 'Energy Calculator Library (16 Suites) | E-WATT',
+      description: 'Unified Indian energy calculator engine for all 28 States + 8 UTs bills, solar subsidy, battery backup, EVs, and wiring safety.',
     },
     '/bill-scanner': {
       title: 'Universal Electricity Bill Scanner (OCR) | E-WATT',
@@ -90,6 +92,14 @@ function getRouteMeta(pathname: string): { title: string; description: string } 
     '/knowledge': {
       title: 'Energy Knowledge & Consumer Education Center | E-WATT',
       description: 'Learn how to read Indian electricity bills, understand net metering, and exercise consumer rights.',
+    },
+    '/pro-lab': {
+      title: 'Pro Lab: Circuit MCB Simulator & Sensor Diagnostics | E-WATT',
+      description: 'Interactive 2D home circuit MCB trip tester, grid voltage stress tester, camera/mic/gyro sensors, and BEE Star evaluator.',
+    },
+    '/engage': {
+      title: 'Energy Challenge, Safety Audit, Glossary & Open API | E-WATT',
+      description: '30-day saving challenge, Energy IQ quiz with PDF certificate, IS 732 wiring guide, offline glossary, and JSON tariff API.',
     },
   };
   return map[pathname] || map['/'];
@@ -223,6 +233,12 @@ export default function App() {
     }
     if (pathname === '/knowledge') {
       return <KnowledgePage lang={lang} />;
+    }
+    if (pathname === '/pro-lab') {
+      return <VisualAndSensorLabPage lang={lang} />;
+    }
+    if (pathname === '/engage') {
+      return <EngageAndToolsPage lang={lang} />;
     }
     if (pathname === '/about') {
       return <AboutContactPage mode="about" lang={lang} />;

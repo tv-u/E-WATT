@@ -8,9 +8,12 @@
   <url><loc>/calculators/solar-roi</loc><priority>0.8</priority></url>
   <url><loc>/calculators/battery-inverter</loc><priority>0.8</priority></url>
   <url><loc>/calculators/ev-charging</loc><priority>0.8</priority></url>
+  <url><loc>/calculators/prepaid-runway</loc><priority>0.8</priority></url>
+  <url><loc>/calculators/safety-wiring</loc><priority>0.8</priority></url>
   <url><loc>/calculators/appliance-cost</loc><priority>0.8</priority></url>
   <url><loc>/bill-scanner</loc><priority>0.9</priority></url>
   <url><loc>/meter-lab</loc><priority>0.8</priority></url>
+  <url><loc>/pro-lab</loc><priority>0.8</priority></url>
   <url><loc>/solar</loc><priority>0.9</priority></url>
   <url><loc>/solar-roof</loc><priority>0.8</priority></url>
   <url><loc>/battery-inverter</loc><priority>0.8</priority></url>
@@ -22,6 +25,7 @@
   <url><loc>/ai-assistant</loc><priority>0.8</priority></url>
   <url><loc>/vault</loc><priority>0.7</priority></url>
   <url><loc>/reports</loc><priority>0.7</priority></url>
+  <url><loc>/engage</loc><priority>0.8</priority></url>
   <url><loc>/knowledge</loc><priority>0.8</priority></url>
   <url><loc>/about</loc><priority>0.6</priority></url>
   <url><loc>/contact</loc><priority>0.6</priority></url>

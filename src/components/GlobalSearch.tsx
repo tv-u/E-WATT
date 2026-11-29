@@ -85,11 +85,27 @@ export const GlobalSearch: React.FC<{
       },
       {
         id: 'tool-ai',
-        title: lang === 'hi' ? 'AI ऊर्जा कमांड सेंटर (हिंदी/English)' : 'AI Energy Command Center (Hindi & English)',
-        subtitle: lang === 'hi' ? 'बिजली बिल समझें और ऊर्जा बचत सलाह लें' : 'Source-backed energy Q&A with voice support',
+        title: lang === 'hi' ? 'AI ऊर्जा कमांड व ऑफलाइन बॉट' : 'AI Energy Command & Offline Bot',
+        subtitle: lang === 'hi' ? 'ऑनलाइन AI व बिना इंटरनेट वॉइस कैलकुलेटर' : 'Server AI & zero-network offline voice bot',
         path: '/ai-assistant',
         kind: 'AI',
-        searchBlob: 'ai assistant chat voice hindi english energy advice',
+        searchBlob: 'ai assistant chat voice hindi english energy advice offline bot',
+      },
+      {
+        id: 'tool-pro-lab',
+        title: lang === 'hi' ? 'प्रो-लैब: सर्किट MCB सिम्युलेटर व सेंसर' : 'Pro Lab: Circuit MCB Trip & Sensor Diagnostics',
+        subtitle: lang === 'hi' ? 'MCB/RCCB ट्रिप टेस्ट, वोल्टेज स्ट्रेस, कैमरा/माइक/जायरो, BEE स्टार' : 'MCB trip simulator, 50Hz mic hum, camera lux, gyro tilt & BEE star',
+        path: '/pro-lab',
+        kind: lang === 'hi' ? 'लैब' : 'Pro Lab',
+        searchBlob: 'pro lab mcb rccb circuit trip sensor camera mic 50hz gyro tilt lux bee star voltage',
+      },
+      {
+        id: 'tool-engage',
+        title: lang === 'hi' ? '30-दिन बचत चैलेंज, क्विज, शब्दावली व JSON API' : 'Energy Challenge, IQ Quiz, Glossary & Tariff API',
+        subtitle: lang === 'hi' ? 'सेफ्टी ऑडिट, IS 732 वायरिंग रंग, सर्टिफिकेट व डेवलपर JSON' : '30-day habits, PDF certificate quiz, safety audit, IS 732 & JSON API',
+        path: '/engage',
+        kind: lang === 'hi' ? 'टूल्स' : 'Engage & API',
+        searchBlob: 'challenge quiz certificate safety audit vampire power glossary is 732 wiring json api',
       },
     ];
 
